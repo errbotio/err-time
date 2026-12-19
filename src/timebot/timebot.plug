@@ -1,9 +1,12 @@
 [Core]
 Name = TimeBot
-Module = timeBot
+Module = timebot
 
 [Documentation]
 Description = what time is it ?
 
 [Python]
 Version = 3
+
+[Errbot]
+min = 6.1.0
